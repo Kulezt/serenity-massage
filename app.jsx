@@ -502,10 +502,10 @@ function App() {
             <div>
               <small>CONNECT</small>
               <p>
-                <a href="tel:+15551234567">(555) 123–4567</a>
+                <a href="tel:+12512931987">(251) 293-1987</a>
                 <br />
-                <a href="mailto:hello@serenitymassage.com">
-                  hello@serenitymassage.com
+                <a href="mailto:jessycaa258@gmail.com">
+                 jessycaa258@gmail.com
                 </a>
               </p>
             </div>
