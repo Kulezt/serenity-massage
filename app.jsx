@@ -507,7 +507,7 @@ function App() {
             <div>
               <small>CONNECT</small>
               <p>
-                <a href="tel:+12512931987">(251) 293-1987</a>
+                <a href="sms:+12512931987">Text (251) 293-1987</a>
                 <br />
                 <a href="mailto:jessycaa258@gmail.com">
                  jessycaa258@gmail.com
