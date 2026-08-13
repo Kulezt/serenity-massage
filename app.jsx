@@ -1,4 +1,4 @@
-const { useState } = React;
+const { useEffect, useState } = React;
 
 const services = [
   {
@@ -171,6 +171,11 @@ function App() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [reviewIndex, setReviewIndex] = useState(0);
   const [activeImage, setActiveImage] = useState(null);
+
+  useEffect(() => {
+    document.body.classList.toggle("booking-open", bookingOpen);
+    return () => document.body.classList.remove("booking-open");
+  }, [bookingOpen]);
 
   const openBooking = () => {
     setSubmitted(false);

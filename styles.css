@@ -25,6 +25,10 @@ body {
     line-height: 1.65
 }
 
+body.booking-open {
+    overflow: hidden;
+}
+
 button,
 input,
 select {
@@ -709,14 +713,21 @@ footer>div {
     background: rgba(32, 38, 31, .65);
     display: grid;
     place-items: center;
-    padding: 20px
+    padding: 20px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch
 }
 
 .booking-modal {
     position: relative;
     background: var(--cream);
     width: min(560px, 100%);
-    padding: 46px
+    padding: 46px;
+    max-height: calc(100dvh - 40px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch
 }
 
 .booking-modal h2 {
@@ -1056,7 +1067,17 @@ form .button {
     }
 
     .booking-modal {
-        padding: 38px 25px
+        width: 100%;
+        min-height: 100dvh;
+        max-height: none;
+        padding: 38px 25px 54px;
+        overflow-y: visible
+    }
+
+    .modal-backdrop {
+        display: block;
+        padding: 0;
+        touch-action: pan-y
     }
 
     .contact h2 {
