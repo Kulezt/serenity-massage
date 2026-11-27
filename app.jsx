@@ -206,8 +206,8 @@ function App() {
   return (
     <>
       <header className="site-header">
-        <a href="#top" className="logo" aria-label="Serenity home">
-          <span>serenity</span>
+        <a href="#top" className="logo" aria-label="Jessica home">
+          <span>Jessica</span>
           <small>MASSAGE THERAPY</small>
         </a>
         <button
@@ -279,7 +279,7 @@ function App() {
             </h2>
           </div>
           <p className="intro-copy">
-            At Serenity, every session begins with listening. Whether you need
+            At Jessica Massage, every session begins with listening. Whether you need
             to release long-held tension, recover after movement, or simply
             exhale, your treatment is created around you.
           </p>
@@ -507,7 +507,7 @@ function App() {
             <div>
               <small>CONNECT</small>
               <p>
-                <a href="sms:+12512931987">Text (251) 293-1987</a>
+                <a href="sms:+15715492188">Text (571) 549-2188</a>
                 <br />
                 <a href="mailto:jessycaa258@gmail.com">
                  jessycaa258@gmail.com
@@ -527,10 +527,10 @@ function App() {
       </main>
       <footer>
         <a href="#top" className="logo">
-          <span>serenity</span>
+          <span>Jessica</span>
           <small>MASSAGE THERAPY</small>
         </a>
-        <p>© 2026 Serenity Massage Therapy. All rights reserved.</p>
+        <p>© 2026 Jessica Massage Therapy. All rights reserved.</p>
         <div>
           <a href="#">Instagram</a>
           <a href="#">Facebook</a>
