@@ -34,28 +34,28 @@ const services = [
     title: "Nuru Massage (Erotic Massage)",
     time: "60 / 90 min",
     price: "$200 / $250",
-    text: "A sensual, full-body massage using a special gel for a smooth, gliding experience.",
+    text: "An intimate, full-body sensory experience featuring smooth, flowing movements and specialised Nuru gel for a uniquely relaxing and indulgent experience.",
   },
   {
     icon: "✿",
     title: "Aromatherapy Massage",
     time: "60 / 90 min",
     price: "$100 / $135",
-    text: "Customized essential oil blends enhance relaxation and promote emotional well-being.",
+    text: "A calming, full-body massage enhanced with custom-blended pure essential oils. Combines smooth, rhythmic strokes with therapeutic plant extracts to ease stress, uplift your mood, and promote deep mental and physical balance..",
   },
   {
     icon: "☀",
     title: "Sports Massage",
     time: "60 / 90 min",
     price: "$110 / $145",
-    text: "Targeted techniques to improve flexibility, prevent injuries, and support athletic performance.",
+    text: "A targeted, high-impact massage designed for active bodies and athletes. Combines deep tissue techniques, trigger-point therapy, and assisted stretching to relieve muscle soreness, improve flexibility, and accelerate post-workout recovery.",
   },
   {
     icon: "❂",
     title: "Reflexology",
     time: "30 / 60 min",
     price: "$60 / $95",
-    text: "A focused treatment on the feet and hands to promote overall balance and wellness.",
+    text: "A focused, therapeutic pressure-point treatment targeting specific reflex zones on the feet, hands, and ears that correspond to organs and systems throughout the body. Relieves tension, boosts energy flow, and promotes full-body balance and relaxation.",
   }
 
 ];
