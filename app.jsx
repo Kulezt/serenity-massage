@@ -215,7 +215,7 @@ function App() {
         <a href="#top" className="logo" aria-label="Jessica home">
           <span>Jessica</span>
           <small>MASSAGE THERAPY</small>
-          <small>(SERENITY MASSAGE)</small>
+          <span>(SERENITY MASSAGE)</span>
         </a>
         <button
           className="menu-toggle"
