@@ -5,14 +5,14 @@ const services = [
     icon: "✦",
     title: "Swedish Massage",
     time: "60 / 90 min",
-    price: "$95 / $130",
+    price: "$100 / $140",
     text: "A flowing, calming treatment to melt tension and restore your natural rhythm.",
   },
   {
     icon: "◒",
     title: "Deep Tissue",
     time: "60 / 90 min",
-    price: "$115 / $150",
+    price: "$120 / $160",
     text: "Focused, therapeutic work for stubborn knots, chronic tightness, and active bodies.",
   },
   {
@@ -31,7 +31,7 @@ const services = [
   },
   {
     icon: "✧",
-    title: "Nuru Massage",
+    title: "Nuru Massage (Erotic Massage)",
     time: "60 / 90 min",
     price: "$200 / $250",
     text: "A sensual, full-body massage using a special gel for a smooth, gliding experience.",
@@ -61,10 +61,10 @@ const services = [
 ];
 
 const prices = [
-  ["Signature Calm", "60 minutes", "$95"],
-  ["Extended Renewal", "90 minutes", "$130"],
-  ["Deep Relief", "60 minutes", "$115"],
-  ["Restorative Ritual", "120 minutes", "$180"],
+  ["Signature Calm", "60 minutes", "$100"],
+  ["Extended Renewal", "90 minutes", "$140"],
+  ["Deep Relief", "60 minutes", "$120"],
+  ["Restorative Ritual", "120 minutes", "$165"],
 ];
 
 const reviews = [
@@ -133,7 +133,13 @@ const reviews = [
       "I can’t recommend this place enough. The care and attention to detail are unmatched.",
     name: "Lucas D.",
     detail: "Extended Renewal · 5 stars",
-  }
+  },
+  {
+    quote:
+      "A truly exceptional experience. I left feeling lighter, calmer, and more centered than I have in years.",
+    name: "Emma J.",
+    detail: "Swedish Massage · 4 stars",
+  },
 ];
 
 const gallery = [
@@ -209,6 +215,7 @@ function App() {
         <a href="#top" className="logo" aria-label="Jessica home">
           <span>Jessica</span>
           <small>MASSAGE THERAPY</small>
+          <small>(SERENITY MASSAGE)</small>
         </a>
         <button
           className="menu-toggle"
