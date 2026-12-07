@@ -444,7 +444,7 @@ function App() {
         </section>
 
         <section id="reviews" className="reviews section-pad">
-          <p className="eyebrow">KIND WORDS</p>
+          <p className="eyebrow">REVIEWS</p>
           <div className="review-mark">“</div>
           <div className="reviews-window" aria-live="polite">
             <div
